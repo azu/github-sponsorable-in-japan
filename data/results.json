@@ -1766,25 +1766,6 @@
     }
   },
   {
-    "login": "mayuki",
-    "name": "Mayuki Sawatari",
-    "url": "https://github.com/mayuki",
-    "location": "Tokyo, Japan",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/9012?u=c9cec9f9808c1cdd36d3e7ba93d36f543e625f73&v=4",
-    "bio": "Software Developer; Microsoft MVP for Developer Technologies",
-    "pinnedItems": {
-      "edges": [
-        {
-          "node": {
-            "name": "Cocona",
-            "description": "Micro-framework for .NET console application. Cocona makes it easy and fast to build console applications on .NET.",
-            "url": "https://github.com/mayuki/Cocona"
-          }
-        }
-      ]
-    }
-  },
-  {
     "login": "cho45",
     "name": "Satoh, Hiroh",
     "url": "https://github.com/cho45",
@@ -1798,6 +1779,25 @@
             "name": "micro-template.js",
             "description": "template engine for JavaScript which is similar to embed.js.",
             "url": "https://github.com/cho45/micro-template.js"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "login": "mayuki",
+    "name": "Mayuki Sawatari",
+    "url": "https://github.com/mayuki",
+    "location": "Tokyo, Japan",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/9012?u=c9cec9f9808c1cdd36d3e7ba93d36f543e625f73&v=4",
+    "bio": "Software Developer; Microsoft MVP for Developer Technologies",
+    "pinnedItems": {
+      "edges": [
+        {
+          "node": {
+            "name": "Cocona",
+            "description": "Micro-framework for .NET console application. Cocona makes it easy and fast to build console applications on .NET.",
+            "url": "https://github.com/mayuki/Cocona"
           }
         }
       ]
@@ -1978,6 +1978,25 @@
     }
   },
   {
+    "login": "kananinirav",
+    "name": "kanani Nirav",
+    "url": "https://github.com/kananinirav",
+    "location": "Tokyo, Japan",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/30398499?u=407c4ffcde18f52e2a75789d1a4b3587c264e268&v=4",
+    "bio": "Senior Software Engineer",
+    "pinnedItems": {
+      "edges": [
+        {
+          "node": {
+            "name": "AWS-Certified-Cloud-Practitioner-Notes",
+            "description": "AWS Certified Cloud Practitioner Short Notes And Practice Exams (CLF-C02)",
+            "url": "https://github.com/kananinirav/AWS-Certified-Cloud-Practitioner-Notes"
+          }
+        }
+      ]
+    }
+  },
+  {
     "login": "icoxfog417",
     "name": "Takahiro Kubo",
     "url": "https://github.com/icoxfog417",
@@ -2005,25 +2024,6 @@
     "bio": "",
     "pinnedItems": {
       "edges": []
-    }
-  },
-  {
-    "login": "kananinirav",
-    "name": "kanani Nirav",
-    "url": "https://github.com/kananinirav",
-    "location": "Tokyo, Japan",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/30398499?u=407c4ffcde18f52e2a75789d1a4b3587c264e268&v=4",
-    "bio": "Senior Software Engineer",
-    "pinnedItems": {
-      "edges": [
-        {
-          "node": {
-            "name": "AWS-Certified-Cloud-Practitioner-Notes",
-            "description": "AWS Certified Cloud Practitioner Short Notes And Practice Exams (CLF-C02)",
-            "url": "https://github.com/kananinirav/AWS-Certified-Cloud-Practitioner-Notes"
-          }
-        }
-      ]
     }
   },
   {
@@ -2486,25 +2486,6 @@
     }
   },
   {
-    "login": "hannoeru",
-    "name": "ハン / Han",
-    "url": "https://github.com/hannoeru",
-    "location": "Tokyo, Japan.",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/16288797?u=c44c06cac93187aa1501dd964339f7b1c23f6bb6&v=4",
-    "bio": "If you never break anything, you're probably not moving fast enough.",
-    "pinnedItems": {
-      "edges": [
-        {
-          "node": {
-            "name": "vite-plugin-pages",
-            "description": "File system based route generator for ⚡️Vite",
-            "url": "https://github.com/hannoeru/vite-plugin-pages"
-          }
-        }
-      ]
-    }
-  },
-  {
     "login": "ubugeeei",
     "name": "ubugeeei",
     "url": "https://github.com/ubugeeei",
@@ -2518,6 +2499,25 @@
             "name": "vize",
             "description": "blazing fast Vue.js toolchain. compiler, linter, type checker, formatter, lsp, story system, editors.  already 50k+ tests.",
             "url": "https://github.com/ubugeeei-prod/vize"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "login": "hannoeru",
+    "name": "ハン / Han",
+    "url": "https://github.com/hannoeru",
+    "location": "Tokyo, Japan.",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/16288797?u=c44c06cac93187aa1501dd964339f7b1c23f6bb6&v=4",
+    "bio": "If you never break anything, you're probably not moving fast enough.",
+    "pinnedItems": {
+      "edges": [
+        {
+          "node": {
+            "name": "vite-plugin-pages",
+            "description": "File system based route generator for ⚡️Vite",
+            "url": "https://github.com/hannoeru/vite-plugin-pages"
           }
         }
       ]
@@ -2576,6 +2576,17 @@
     }
   },
   {
+    "login": "pocke",
+    "name": "Masataka Pocke Kuwabara",
+    "url": "https://github.com/pocke",
+    "location": "Okayama, Japan",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/4361134?v=4",
+    "bio": "",
+    "pinnedItems": {
+      "edges": []
+    }
+  },
+  {
     "login": "sksat",
     "name": "sksat",
     "url": "https://github.com/sksat",
@@ -2592,17 +2603,6 @@
           }
         }
       ]
-    }
-  },
-  {
-    "login": "pocke",
-    "name": "Masataka Pocke Kuwabara",
-    "url": "https://github.com/pocke",
-    "location": "Okayama, Japan",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/4361134?v=4",
-    "bio": "",
-    "pinnedItems": {
-      "edges": []
     }
   },
   {
@@ -2916,6 +2916,17 @@
     }
   },
   {
+    "login": "lightsound",
+    "name": "しまぶー",
+    "url": "https://github.com/lightsound",
+    "location": "Miyazaki - Japan",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/8220973?u=1f20a35674da9f6c948b5edffd9134b938d17f50&v=4",
+    "bio": "",
+    "pinnedItems": {
+      "edges": []
+    }
+  },
+  {
     "login": "shoheiyokoyama",
     "name": "Shohei Yokoyama",
     "url": "https://github.com/shoheiyokoyama",
@@ -2932,17 +2943,6 @@
           }
         }
       ]
-    }
-  },
-  {
-    "login": "lightsound",
-    "name": "しまぶー",
-    "url": "https://github.com/lightsound",
-    "location": "Miyazaki - Japan",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/8220973?u=1f20a35674da9f6c948b5edffd9134b938d17f50&v=4",
-    "bio": "",
-    "pinnedItems": {
-      "edges": []
     }
   },
   {
@@ -3196,25 +3196,6 @@
     }
   },
   {
-    "login": "ikegami-yukino",
-    "name": "IKEGAMI Yukino",
-    "url": "https://github.com/ikegami-yukino",
-    "location": "Tokyo, Japan",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/780831?u=41cb886c7505a8e6c904013d7046d06ce5985404&v=4",
-    "bio": "I am interested in Natural Language Processing (NLP).\r\nI develop OSS for the benefit of the public.",
-    "pinnedItems": {
-      "edges": [
-        {
-          "node": {
-            "name": "neologdn",
-            "description": "Japanese text normalizer for mecab-neologd",
-            "url": "https://github.com/ikegami-yukino/neologdn"
-          }
-        }
-      ]
-    }
-  },
-  {
     "login": "yasulab",
     "name": "Yohei Yasukawa",
     "url": "https://github.com/yasulab",
@@ -3228,6 +3209,25 @@
             "name": "rails",
             "description": "Ruby on Rails",
             "url": "https://github.com/rails/rails"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "login": "ikegami-yukino",
+    "name": "IKEGAMI Yukino",
+    "url": "https://github.com/ikegami-yukino",
+    "location": "Tokyo, Japan",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/780831?u=41cb886c7505a8e6c904013d7046d06ce5985404&v=4",
+    "bio": "I am interested in Natural Language Processing (NLP).\r\nI develop OSS for the benefit of the public.",
+    "pinnedItems": {
+      "edges": [
+        {
+          "node": {
+            "name": "neologdn",
+            "description": "Japanese text normalizer for mecab-neologd",
+            "url": "https://github.com/ikegami-yukino/neologdn"
           }
         }
       ]
@@ -3378,6 +3378,25 @@
     }
   },
   {
+    "login": "ShisatoYano",
+    "name": "Shisato Yano",
+    "url": "https://github.com/ShisatoYano",
+    "location": "Japan",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/40762735?u=59d002c710ce19249a6a0df327a815d5b4a01fa3&v=4",
+    "bio": "Algorithm and Software engineer for Autonomous navigation system",
+    "pinnedItems": {
+      "edges": [
+        {
+          "node": {
+            "name": "AutonomousVehicleControlBeginnersGuide",
+            "description": "Learn autonomous driving by building it: Python simulations and an open textbook where one self-driving system grows chapter by chapter.",
+            "url": "https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide"
+          }
+        }
+      ]
+    }
+  },
+  {
     "login": "Reputeless",
     "name": "Ryo Suzuki",
     "url": "https://github.com/Reputeless",
@@ -3410,25 +3429,6 @@
             "name": "acmebot",
             "description": "Automated ACME SSL/TLS certificate management built around Azure Key Vault",
             "url": "https://github.com/polymind-inc/acmebot"
-          }
-        }
-      ]
-    }
-  },
-  {
-    "login": "ShisatoYano",
-    "name": "Shisato Yano",
-    "url": "https://github.com/ShisatoYano",
-    "location": "Japan",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/40762735?u=59d002c710ce19249a6a0df327a815d5b4a01fa3&v=4",
-    "bio": "Algorithm and Software engineer for Autonomous navigation system",
-    "pinnedItems": {
-      "edges": [
-        {
-          "node": {
-            "name": "AutonomousVehicleControlBeginnersGuide",
-            "description": "Learn autonomous driving by building it: Python simulations and an open textbook where one self-driving system grows chapter by chapter.",
-            "url": "https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide"
           }
         }
       ]
@@ -3750,25 +3750,6 @@
     }
   },
   {
-    "login": "terasakisatoshi",
-    "name": "Satoshi Terasaki",
-    "url": "https://github.com/terasakisatoshi",
-    "location": "Miyagi/Japan",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/16760547?u=24c7c259e3d42a3b2ead4f026a019305232157bd&v=4",
-    "bio": "JuliaLang package/code creator\r\nMiyagi, Sendai/Japan\r\n　\r\nMainLang: Julia/Python",
-    "pinnedItems": {
-      "edges": [
-        {
-          "node": {
-            "name": "ClaudeREPL.jl",
-            "description": "Incomplete but works",
-            "url": "https://github.com/terasakisatoshi/ClaudeREPL.jl"
-          }
-        }
-      ]
-    }
-  },
-  {
     "login": "kenn",
     "name": "Kenn Ejima",
     "url": "https://github.com/kenn",
@@ -3796,6 +3777,25 @@
     "bio": "",
     "pinnedItems": {
       "edges": []
+    }
+  },
+  {
+    "login": "terasakisatoshi",
+    "name": "Satoshi Terasaki",
+    "url": "https://github.com/terasakisatoshi",
+    "location": "Miyagi/Japan",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/16760547?u=24c7c259e3d42a3b2ead4f026a019305232157bd&v=4",
+    "bio": "JuliaLang package/code creator\r\nMiyagi, Sendai/Japan\r\n　\r\nMainLang: Julia/Python",
+    "pinnedItems": {
+      "edges": [
+        {
+          "node": {
+            "name": "ClaudeREPL.jl",
+            "description": "Incomplete but works",
+            "url": "https://github.com/terasakisatoshi/ClaudeREPL.jl"
+          }
+        }
+      ]
     }
   },
   {
@@ -3878,23 +3878,23 @@
     }
   },
   {
-    "login": "mopemope",
-    "name": "Yutaka Matsubara",
-    "url": "https://github.com/mopemope",
-    "location": "Tokyo, Japan",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/22645?v=4",
-    "bio": "\r\n    Psychedelic programmer\r\n",
-    "pinnedItems": {
-      "edges": []
-    }
-  },
-  {
     "login": "hanachin",
     "name": "Seiei Miyagi",
     "url": "https://github.com/hanachin",
     "location": "Naha City, Okinawa, Japan",
     "avatarUrl": "https://avatars.githubusercontent.com/u/167012?u=35efa51df3174d85db5bea5af218f6d70a588124&v=4",
     "bio": "既婚バイ",
+    "pinnedItems": {
+      "edges": []
+    }
+  },
+  {
+    "login": "mopemope",
+    "name": "Yutaka Matsubara",
+    "url": "https://github.com/mopemope",
+    "location": "Tokyo, Japan",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/22645?v=4",
+    "bio": "\r\n    Psychedelic programmer\r\n",
     "pinnedItems": {
       "edges": []
     }
@@ -4281,6 +4281,25 @@
     }
   },
   {
+    "login": "lnkiai",
+    "name": "inori",
+    "url": "https://github.com/lnkiai",
+    "location": "Japan",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/187016380?u=ea1664ff957f228f2d1d3b8868dadf269fda9ee2&v=4",
+    "bio": "",
+    "pinnedItems": {
+      "edges": [
+        {
+          "node": {
+            "name": "m3e-canvas",
+            "description": "Sketch Material 3 Expressive screens in the browser and turn them into vibe-coding prompts.",
+            "url": "https://github.com/lnkiai/m3e-canvas"
+          }
+        }
+      ]
+    }
+  },
+  {
     "login": "tatsuya6502",
     "name": "Tatsuya Kawano",
     "url": "https://github.com/tatsuya6502",
@@ -4346,25 +4365,6 @@
     "bio": "Indie Mobile App Developer",
     "pinnedItems": {
       "edges": []
-    }
-  },
-  {
-    "login": "lnkiai",
-    "name": "inori",
-    "url": "https://github.com/lnkiai",
-    "location": "Japan",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/187016380?u=ea1664ff957f228f2d1d3b8868dadf269fda9ee2&v=4",
-    "bio": "",
-    "pinnedItems": {
-      "edges": [
-        {
-          "node": {
-            "name": "m3e-canvas",
-            "description": "Sketch Material 3 Expressive screens in the browser and turn them into vibe-coding prompts.",
-            "url": "https://github.com/lnkiai/m3e-canvas"
-          }
-        }
-      ]
     }
   },
   {
@@ -4512,25 +4512,6 @@
     }
   },
   {
-    "login": "s1204IT",
-    "name": "Syuugo",
-    "url": "https://github.com/s1204IT",
-    "location": "Japan",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/52069677?u=21b0967eee85615ccd45adf24e2f358f8412b4a7&v=4",
-    "bio": "Always sleepy 😪",
-    "pinnedItems": {
-      "edges": [
-        {
-          "node": {
-            "name": "Dhizuku",
-            "description": "A tool that can share DeviceOwner permissions to other application.",
-            "url": "https://github.com/iamr0s/Dhizuku"
-          }
-        }
-      ]
-    }
-  },
-  {
     "login": "bb-qq",
     "name": null,
     "url": "https://github.com/bb-qq",
@@ -4544,6 +4525,25 @@
             "name": "android_device_lge_v31",
             "description": null,
             "url": "https://github.com/bb-qq/android_device_lge_v31"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "login": "s1204IT",
+    "name": "Syuugo",
+    "url": "https://github.com/s1204IT",
+    "location": "Japan",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/52069677?u=21b0967eee85615ccd45adf24e2f358f8412b4a7&v=4",
+    "bio": "Always sleepy 😪",
+    "pinnedItems": {
+      "edges": [
+        {
+          "node": {
+            "name": "Dhizuku",
+            "description": "A tool that can share DeviceOwner permissions to other application.",
+            "url": "https://github.com/iamr0s/Dhizuku"
           }
         }
       ]
@@ -4607,25 +4607,6 @@
     }
   },
   {
-    "login": "sienori",
-    "name": null,
-    "url": "https://github.com/sienori",
-    "location": "Tokyo, Japan",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/29514424?u=12f0b17b4b901f5e0e0467b06a8f99984ecc741f&v=4",
-    "bio": "Software engineer",
-    "pinnedItems": {
-      "edges": [
-        {
-          "node": {
-            "name": "Tab-Session-Manager",
-            "description": "WebExtensions for restoring and saving window / tab states",
-            "url": "https://github.com/sienori/Tab-Session-Manager"
-          }
-        }
-      ]
-    }
-  },
-  {
     "login": "rosylilly",
     "name": "Sho Kusano",
     "url": "https://github.com/rosylilly",
@@ -4639,6 +4620,25 @@
             "name": "git-tasukete",
             "description": "gitで助けて欲しい時に",
             "url": "https://github.com/rosylilly/git-tasukete"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "login": "sienori",
+    "name": null,
+    "url": "https://github.com/sienori",
+    "location": "Tokyo, Japan",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/29514424?u=12f0b17b4b901f5e0e0467b06a8f99984ecc741f&v=4",
+    "bio": "Software engineer",
+    "pinnedItems": {
+      "edges": [
+        {
+          "node": {
+            "name": "Tab-Session-Manager",
+            "description": "WebExtensions for restoring and saving window / tab states",
+            "url": "https://github.com/sienori/Tab-Session-Manager"
           }
         }
       ]
@@ -4691,6 +4691,25 @@
     "bio": "Please write your favorite part of Yakiniku in your scout email.",
     "pinnedItems": {
       "edges": []
+    }
+  },
+  {
+    "login": "NarYuki",
+    "name": "Yuki",
+    "url": "https://github.com/NarYuki",
+    "location": "Niigata, Japan",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/119187792?u=13f1ab0754d70733a58d60bbd3d2faa9a4fae8ea&v=4",
+    "bio": "TECH OTAKUS SAVE THE WORLD",
+    "pinnedItems": {
+      "edges": [
+        {
+          "node": {
+            "name": "Droidmony",
+            "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+            "url": "https://github.com/NarYuki/Droidmony"
+          }
+        }
+      ]
     }
   },
   {
@@ -4947,6 +4966,25 @@
     }
   },
   {
+    "login": "chrissotraidis",
+    "name": "Chris Sotraidis",
+    "url": "https://github.com/chrissotraidis",
+    "location": "Tokyo, Japan",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/56282582?u=a106d547aa6f65aafd1161125d613eef1153bfd0&v=4",
+    "bio": "Product, automation and developer tools. I also build unofficial game adaptations and write Spatial Awareness.",
+    "pinnedItems": {
+      "edges": [
+        {
+          "node": {
+            "name": "kartpad",
+            "description": "Mario Kart Wii and Retro Rewind, native for Android, iOS, iPadOS and macOS, with an experimental tvOS preview.",
+            "url": "https://github.com/chrissotraidis/kartpad"
+          }
+        }
+      ]
+    }
+  },
+  {
     "login": "faithandbrave",
     "name": "Akira Takahashi",
     "url": "https://github.com/faithandbrave",
@@ -4971,25 +5009,6 @@
             "name": "madoka",
             "description": "カスタムROMビルド用マネージャースクリプト",
             "url": "https://github.com/lindwurm/madoka"
-          }
-        }
-      ]
-    }
-  },
-  {
-    "login": "chrissotraidis",
-    "name": "Chris Sotraidis",
-    "url": "https://github.com/chrissotraidis",
-    "location": "Tokyo, Japan",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/56282582?u=a106d547aa6f65aafd1161125d613eef1153bfd0&v=4",
-    "bio": "Product, automation and developer tools. I also build unofficial game adaptations and write Spatial Awareness.",
-    "pinnedItems": {
-      "edges": [
-        {
-          "node": {
-            "name": "kartpad",
-            "description": "Mario Kart Wii and Retro Rewind, native for Android, iOS, iPadOS and macOS, with an experimental tvOS preview.",
-            "url": "https://github.com/chrissotraidis/kartpad"
           }
         }
       ]
@@ -5066,25 +5085,6 @@
             "name": "AppContainer",
             "description": "🧳 Library that makes it easy to create multiple environments within a single app. You can switch environments without deleting the application.",
             "url": "https://github.com/p-x9/AppContainer"
-          }
-        }
-      ]
-    }
-  },
-  {
-    "login": "NarYuki",
-    "name": "Yuki",
-    "url": "https://github.com/NarYuki",
-    "location": "Niigata, Japan",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/119187792?u=13f1ab0754d70733a58d60bbd3d2faa9a4fae8ea&v=4",
-    "bio": "TECH OTAKUS SAVE THE WORLD",
-    "pinnedItems": {
-      "edges": [
-        {
-          "node": {
-            "name": "Droidmony",
-            "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
-            "url": "https://github.com/NarYuki/Droidmony"
           }
         }
       ]
@@ -5219,19 +5219,19 @@
     }
   },
   {
-    "login": "tk0miya",
-    "name": "Takeshi KOMIYA",
-    "url": "https://github.com/tk0miya",
-    "location": "Saitama, Japan",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/748828?u=c5ca40b7274d4563c862550add47ec5dabcecdfa&v=4",
-    "bio": "",
+    "login": "otnc",
+    "name": "otoneko.",
+    "url": "https://github.com/otnc",
+    "location": "Hakodate, Hokkaido, Japan",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/116952822?u=10ce621157aa21b803d88ef73707127f3d3918aa&v=4",
+    "bio": "🇯🇵 20yo | ネタ駆動開発 | Half-stack? dev / Funny OSS dev / OSS contributor\r\n| Others: @oto-lab ",
     "pinnedItems": {
       "edges": [
         {
           "node": {
-            "name": "sphinx",
-            "description": "The Sphinx documentation generator",
-            "url": "https://github.com/sphinx-doc/sphinx"
+            "name": "Meltype",
+            "description": "雪解けのように、半角/全角の壁を溶かす日本語入力。",
+            "url": "https://github.com/meltype/Meltype"
           }
         }
       ]
@@ -5257,19 +5257,19 @@
     }
   },
   {
-    "login": "otnc",
-    "name": "otoneko.",
-    "url": "https://github.com/otnc",
-    "location": "Hakodate, Hokkaido, Japan",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/116952822?u=10ce621157aa21b803d88ef73707127f3d3918aa&v=4",
-    "bio": "🇯🇵 20yo | ネタ駆動開発 | Half-stack? dev / Funny OSS dev / OSS contributor\r\n| Others: @oto-lab ",
+    "login": "tk0miya",
+    "name": "Takeshi KOMIYA",
+    "url": "https://github.com/tk0miya",
+    "location": "Saitama, Japan",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/748828?u=c5ca40b7274d4563c862550add47ec5dabcecdfa&v=4",
+    "bio": "",
     "pinnedItems": {
       "edges": [
         {
           "node": {
-            "name": "Meltype",
-            "description": "雪解けのように、半角/全角の壁を溶かす日本語入力。",
-            "url": "https://github.com/meltype/Meltype"
+            "name": "sphinx",
+            "description": "The Sphinx documentation generator",
+            "url": "https://github.com/sphinx-doc/sphinx"
           }
         }
       ]
@@ -5319,7 +5319,7 @@
     "url": "https://github.com/Coordinate-Cat",
     "location": "Tokyo/Japan",
     "avatarUrl": "https://avatars.githubusercontent.com/u/42393004?u=c9409bfd7de2d185a625b7ece314f80481d1a1f0&v=4",
-    "bio": "What Ive learned over the past few years is that if you have time to grow a text editor, you might as well build an app.\r\nIm CRUD monkey.",
+    "bio": "Degloved",
     "pinnedItems": {
       "edges": [
         {
@@ -5591,19 +5591,19 @@
     }
   },
   {
-    "login": "e-jigsaw",
-    "name": "jigsaw",
-    "url": "https://github.com/e-jigsaw",
-    "location": "Tokyo, JAPAN",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/557961?v=4",
-    "bio": "A Web Application/Service Creator.\r\nComing Soon, LLC CEO.",
+    "login": "toshimaru",
+    "name": "Toshimaru",
+    "url": "https://github.com/toshimaru",
+    "location": "Japan",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/803398?v=4",
+    "bio": "Japanese Web Developer. I ♥ Ruby, Rails and OSS.",
     "pinnedItems": {
       "edges": [
         {
           "node": {
-            "name": "nodejs.org",
-            "description": "The Node.js® Website",
-            "url": "https://github.com/nodejs/nodejs.org"
+            "name": "rails",
+            "description": "Ruby on Rails",
+            "url": "https://github.com/rails/rails"
           }
         }
       ]
@@ -5629,19 +5629,19 @@
     }
   },
   {
-    "login": "toshimaru",
-    "name": "Toshimaru",
-    "url": "https://github.com/toshimaru",
-    "location": "Japan",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/803398?v=4",
-    "bio": "Japanese Web Developer. I ♥ Ruby, Rails and OSS.",
+    "login": "e-jigsaw",
+    "name": "jigsaw",
+    "url": "https://github.com/e-jigsaw",
+    "location": "Tokyo, JAPAN",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/557961?v=4",
+    "bio": "A Web Application/Service Creator.\r\nComing Soon, LLC CEO.",
     "pinnedItems": {
       "edges": [
         {
           "node": {
-            "name": "rails",
-            "description": "Ruby on Rails",
-            "url": "https://github.com/rails/rails"
+            "name": "nodejs.org",
+            "description": "The Node.js® Website",
+            "url": "https://github.com/nodejs/nodejs.org"
           }
         }
       ]
@@ -5732,9 +5732,17 @@
     "url": "https://github.com/akiomik",
     "location": "Japan",
     "avatarUrl": "https://avatars.githubusercontent.com/u/1457682?u=383423eb974aba5cbc0e481384ca5d1695811342&v=4",
-    "bio": "Bird lover.",
+    "bio": "Software developer and bird lover based in Japan.",
     "pinnedItems": {
-      "edges": []
+      "edges": [
+        {
+          "node": {
+            "name": "mado",
+            "description": "A fast Markdown linter written in Rust.",
+            "url": "https://github.com/akiomik/mado"
+          }
+        }
+      ]
     }
   },
   {
@@ -6268,25 +6276,6 @@
     }
   },
   {
-    "login": "h3poteto",
-    "name": "AkiraFukushima",
-    "url": "https://github.com/h3poteto",
-    "location": "Japan",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/4631959?u=3a8631c74003326ee420d540d398e4e06fe4caf4&v=4",
-    "bio": "",
-    "pinnedItems": {
-      "edges": [
-        {
-          "node": {
-            "name": "whalebird-desktop",
-            "description": "Single-column Fediverse client for desktop",
-            "url": "https://github.com/h3poteto/whalebird-desktop"
-          }
-        }
-      ]
-    }
-  },
-  {
     "login": "torounit",
     "name": "Hiroshi Urabe",
     "url": "https://github.com/torounit",
@@ -6300,6 +6289,25 @@
             "name": "custom-post-type-permalinks",
             "description": "Edit the permalink of custom post type !",
             "url": "https://github.com/torounit/custom-post-type-permalinks"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "login": "h3poteto",
+    "name": "AkiraFukushima",
+    "url": "https://github.com/h3poteto",
+    "location": "Japan",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/4631959?u=3a8631c74003326ee420d540d398e4e06fe4caf4&v=4",
+    "bio": "",
+    "pinnedItems": {
+      "edges": [
+        {
+          "node": {
+            "name": "whalebird-desktop",
+            "description": "Single-column Fediverse client for desktop",
+            "url": "https://github.com/h3poteto/whalebird-desktop"
           }
         }
       ]
@@ -6578,6 +6586,17 @@
     }
   },
   {
+    "login": "5ym",
+    "name": "Ryuki Maruyama",
+    "url": "https://github.com/5ym",
+    "location": "Atsugi, Kanagawa, Japan",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/13718335?u=61bf0451ba37f62286f3e59f8a227ae4f8161b8e&v=4",
+    "bio": "明記がない限り当方の全コードはAGPL 3.0です.\r\n詳細なプロフィールは下記リンク参照.",
+    "pinnedItems": {
+      "edges": []
+    }
+  },
+  {
     "login": "uonr",
     "name": "uonr",
     "url": "https://github.com/uonr",
@@ -6624,17 +6643,6 @@
           }
         }
       ]
-    }
-  },
-  {
-    "login": "5ym",
-    "name": "Ryuki Maruyama",
-    "url": "https://github.com/5ym",
-    "location": "Atsugi, Kanagawa, Japan",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/13718335?u=61bf0451ba37f62286f3e59f8a227ae4f8161b8e&v=4",
-    "bio": "明記がない限り当方の全コードはAGPL 3.0です.\r\n詳細なプロフィールは下記リンク参照.",
-    "pinnedItems": {
-      "edges": []
     }
   },
   {
@@ -6736,6 +6744,25 @@
     }
   },
   {
+    "login": "kuwacom",
+    "name": "kuwa",
+    "url": "https://github.com/kuwacom",
+    "location": "japan",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/83022348?u=970358b7ed582b24e17a1aeea8b169a8cd6e3e4b&v=4",
+    "bio": "どうも！\r\n\r\nプログラミング・インフラ・電子工作・写真・映像・CG... 好きなこと色々やってる大学生です\r\n質問何でもどうぞ！\r\n\r\n\r\n2代目アカウント",
+    "pinnedItems": {
+      "edges": [
+        {
+          "node": {
+            "name": "ray",
+            "description": "すべての光源から影を計算する撮影用Minecraft影MOD | Minecraft Shader for cinema that calculates shadows from all light sources",
+            "url": "https://github.com/kuwacom/ray"
+          }
+        }
+      ]
+    }
+  },
+  {
     "login": "TURX",
     "name": "Ruixuan Tu",
     "url": "https://github.com/TURX",
@@ -6787,25 +6814,6 @@
             "name": "kubectl-rolesum",
             "description": "Summarize Kubernetes RBAC roles for the specified subjects.",
             "url": "https://github.com/Ladicle/kubectl-rolesum"
-          }
-        }
-      ]
-    }
-  },
-  {
-    "login": "kuwacom",
-    "name": "kuwa",
-    "url": "https://github.com/kuwacom",
-    "location": "japan",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/83022348?u=970358b7ed582b24e17a1aeea8b169a8cd6e3e4b&v=4",
-    "bio": "どうも！\r\n\r\nプログラミング・インフラ・電子工作・写真・映像・CG... 好きなこと色々やってる大学生です\r\n質問何でもどうぞ！\r\n\r\n\r\n2代目アカウント",
-    "pinnedItems": {
-      "edges": [
-        {
-          "node": {
-            "name": "ray",
-            "description": "すべての光源から影を計算する撮影用Minecraft影MOD | Minecraft Shader for cinema that calculates shadows from all light sources",
-            "url": "https://github.com/kuwacom/ray"
           }
         }
       ]
@@ -6929,6 +6937,25 @@
     }
   },
   {
+    "login": "yohasebe",
+    "name": "Yoichiro Hasebe",
+    "url": "https://github.com/yohasebe",
+    "location": "Kyoto, Japan",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/18207?u=7d9e11e07fc4f3da9e3d57057e35415d99979416&v=4",
+    "bio": "",
+    "pinnedItems": {
+      "edges": [
+        {
+          "node": {
+            "name": "monadic-chat",
+            "description": "Monadic Chat is a locally hosted web application for creating and using intelligent chatbots. It gives LLMs a Linux environment on Docker, so they can run code and use external tools.",
+            "url": "https://github.com/yohasebe/monadic-chat"
+          }
+        }
+      ]
+    }
+  },
+  {
     "login": "norihiro",
     "name": "Norihiro Kamae",
     "url": "https://github.com/norihiro",
@@ -6999,25 +7026,6 @@
             "name": "kuma-ui",
             "description": "🐻‍❄️ A Headless, Utility-First, and Zero-Runtime UI Component Library ✨",
             "url": "https://github.com/kuma-ui/kuma-ui"
-          }
-        }
-      ]
-    }
-  },
-  {
-    "login": "yohasebe",
-    "name": "Yoichiro Hasebe",
-    "url": "https://github.com/yohasebe",
-    "location": "Kyoto, Japan",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/18207?u=7d9e11e07fc4f3da9e3d57057e35415d99979416&v=4",
-    "bio": "",
-    "pinnedItems": {
-      "edges": [
-        {
-          "node": {
-            "name": "monadic-chat",
-            "description": "Monadic Chat is a locally hosted web application for creating and using intelligent chatbots. It gives LLMs a Linux environment on Docker, so they can run code and use external tools.",
-            "url": "https://github.com/yohasebe/monadic-chat"
           }
         }
       ]
@@ -7312,25 +7320,6 @@
     }
   },
   {
-    "login": "0x5bfa",
-    "name": null,
-    "url": "https://github.com/0x5bfa",
-    "location": "Kyoto, Japan",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/62196528?u=10fec41d2f191d2858d782bb2600221a013ac765&v=4",
-    "bio": "Reverse engineer.",
-    "pinnedItems": {
-      "edges": [
-        {
-          "node": {
-            "name": "FluentHub",
-            "description": "A stylish yet powerful GitHub client for Windows",
-            "url": "https://github.com/0x5bfa/FluentHub"
-          }
-        }
-      ]
-    }
-  },
-  {
     "login": "toyoshim",
     "name": "Takashi Toyoshima",
     "url": "https://github.com/toyoshim",
@@ -7382,6 +7371,25 @@
             "name": "gemini-cli",
             "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
             "url": "https://github.com/google-gemini/gemini-cli"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "login": "0x5bfa",
+    "name": null,
+    "url": "https://github.com/0x5bfa",
+    "location": "Kyoto, Japan",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/62196528?u=10fec41d2f191d2858d782bb2600221a013ac765&v=4",
+    "bio": "Reverse engineer.",
+    "pinnedItems": {
+      "edges": [
+        {
+          "node": {
+            "name": "FluentHub",
+            "description": "A stylish yet powerful GitHub client for Windows",
+            "url": "https://github.com/0x5bfa/FluentHub"
           }
         }
       ]
@@ -7676,12 +7684,31 @@
     }
   },
   {
+    "login": "drumath2237",
+    "name": "にー兄さん / Kaito Tsutsumi",
+    "url": "https://github.com/drumath2237",
+    "location": "Japan",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/11372210?u=50d33815177ddef13359f6d43933493390df7b99&v=4",
+    "bio": "A software engineer. I love Babylon.js, WebXR, Android XR, 3D Gaussian Splatting.",
+    "pinnedItems": {
+      "edges": [
+        {
+          "node": {
+            "name": "Babylon.js",
+            "description": "Babylon.js is a powerful, beautiful, simple, and open game and rendering engine packed into a friendly JavaScript framework.",
+            "url": "https://github.com/BabylonJS/Babylon.js"
+          }
+        }
+      ]
+    }
+  },
+  {
     "login": "thombashi",
     "name": "Tsuyoshi Hombashi",
     "url": "https://github.com/thombashi",
     "location": "Japan",
     "avatarUrl": "https://avatars.githubusercontent.com/u/15517661?u=fc66e4f996473c347a7396c2ab7a78f9903818bb&v=4",
-    "bio": "💮\r\n🦉💤💤",
+    "bio": "Please do not email me. Open an issue in the relevant repo instead.",
     "pinnedItems": {
       "edges": []
     }
@@ -7695,6 +7722,25 @@
     "bio": "Embedded Engineer.",
     "pinnedItems": {
       "edges": []
+    }
+  },
+  {
+    "login": "yksr-melt",
+    "name": "雪代 / Yukishiro",
+    "url": "https://github.com/yksr-melt",
+    "location": "Japan",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/182478812?u=dd69063ccc2da0ce4eb0c7a39d7fa3ca26aa48cf&v=4",
+    "bio": "nu!!!",
+    "pinnedItems": {
+      "edges": [
+        {
+          "node": {
+            "name": "Meltype",
+            "description": "雪解けのように、半角/全角の壁を溶かす日本語入力。",
+            "url": "https://github.com/meltype/Meltype"
+          }
+        }
+      ]
     }
   },
   {
@@ -7736,25 +7782,6 @@
     }
   },
   {
-    "login": "drumath2237",
-    "name": "にー兄さん / Kaito Tsutsumi",
-    "url": "https://github.com/drumath2237",
-    "location": "Japan",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/11372210?u=50d33815177ddef13359f6d43933493390df7b99&v=4",
-    "bio": "A software engineer. I love Babylon.js, WebXR, Android XR, 3D Gaussian Splatting.",
-    "pinnedItems": {
-      "edges": [
-        {
-          "node": {
-            "name": "Babylon.js",
-            "description": "Babylon.js is a powerful, beautiful, simple, and open game and rendering engine packed into a friendly JavaScript framework.",
-            "url": "https://github.com/BabylonJS/Babylon.js"
-          }
-        }
-      ]
-    }
-  },
-  {
     "login": "p1atdev",
     "name": "Plat",
     "url": "https://github.com/p1atdev",
@@ -7768,25 +7795,6 @@
             "name": "sd-danbooru-tags-upsampler",
             "description": "Makes the prompts for generating anime images more detailed by upsampling Danbooru tags.",
             "url": "https://github.com/p1atdev/sd-danbooru-tags-upsampler"
-          }
-        }
-      ]
-    }
-  },
-  {
-    "login": "yksr-melt",
-    "name": "雪代 / Yukishiro",
-    "url": "https://github.com/yksr-melt",
-    "location": "Japan",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/182478812?u=dd69063ccc2da0ce4eb0c7a39d7fa3ca26aa48cf&v=4",
-    "bio": "nu!!!",
-    "pinnedItems": {
-      "edges": [
-        {
-          "node": {
-            "name": "Meltype",
-            "description": "雪解けのように、半角/全角の壁を溶かす日本語入力。",
-            "url": "https://github.com/meltype/Meltype"
           }
         }
       ]
@@ -8533,6 +8541,17 @@
     }
   },
   {
+    "login": "ksss",
+    "name": "Yuki Kurihara",
+    "url": "https://github.com/ksss",
+    "location": "Tokyo, Japan",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/935310?v=4",
+    "bio": "",
+    "pinnedItems": {
+      "edges": []
+    }
+  },
+  {
     "login": "dotneet",
     "name": "Shinji Yamada",
     "url": "https://github.com/dotneet",
@@ -8574,36 +8593,6 @@
     }
   },
   {
-    "login": "ksss",
-    "name": "Yuki Kurihara",
-    "url": "https://github.com/ksss",
-    "location": "Tokyo, Japan",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/935310?v=4",
-    "bio": "",
-    "pinnedItems": {
-      "edges": []
-    }
-  },
-  {
-    "login": "mizdra",
-    "name": "mizdra",
-    "url": "https://github.com/mizdra",
-    "location": "Japan",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/9639995?u=c89c30b17b1c1630fb400ca0ca7db881776db3fa&v=4",
-    "bio": "My nickname is pronounced \"mizudora\".",
-    "pinnedItems": {
-      "edges": [
-        {
-          "node": {
-            "name": "eslint-interactive",
-            "description": "The CLI tool to fix huge number of ESLint errors",
-            "url": "https://github.com/mizdra/eslint-interactive"
-          }
-        }
-      ]
-    }
-  },
-  {
     "login": "mshibuya",
     "name": "Mitsuhiro Shibuya",
     "url": "https://github.com/mshibuya",
@@ -8623,19 +8612,19 @@
     }
   },
   {
-    "login": "wattai",
-    "name": "wattai",
-    "url": "https://github.com/wattai",
-    "location": "Tokyo / Japan",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/10399305?u=d9f147dfbd3eb363047978ab11be67218895a44d&v=4",
-    "bio": "I am a machine learning related engineer in japan 🇯🇵",
+    "login": "mizdra",
+    "name": "mizdra",
+    "url": "https://github.com/mizdra",
+    "location": "Japan",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/9639995?u=c89c30b17b1c1630fb400ca0ca7db881776db3fa&v=4",
+    "bio": "My nickname is pronounced \"mizudora\".",
     "pinnedItems": {
       "edges": [
         {
           "node": {
-            "name": "affordable-inverted-pendulum",
-            "description": "Design an inverted pendulum in affordable price.",
-            "url": "https://github.com/wattai/affordable-inverted-pendulum"
+            "name": "eslint-interactive",
+            "description": "The CLI tool to fix huge number of ESLint errors",
+            "url": "https://github.com/mizdra/eslint-interactive"
           }
         }
       ]
@@ -8661,25 +8650,6 @@
     }
   },
   {
-    "login": "lundman",
-    "name": "Jorgen Lundman",
-    "url": "https://github.com/lundman",
-    "location": "Tokyo, Japan",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/637168?u=f154b4eef3d3c2fcc9d64f8cdfb4a7c0733524fd&v=4",
-    "bio": null,
-    "pinnedItems": {
-      "edges": [
-        {
-          "node": {
-            "name": "zfs",
-            "description": "OpenZFS on OS X",
-            "url": "https://github.com/openzfsonosx/zfs"
-          }
-        }
-      ]
-    }
-  },
-  {
     "login": "ushitora-anqou",
     "name": "Ryotaro Banno",
     "url": "https://github.com/ushitora-anqou",
@@ -8699,6 +8669,25 @@
     }
   },
   {
+    "login": "lundman",
+    "name": "Jorgen Lundman",
+    "url": "https://github.com/lundman",
+    "location": "Tokyo, Japan",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/637168?u=f154b4eef3d3c2fcc9d64f8cdfb4a7c0733524fd&v=4",
+    "bio": null,
+    "pinnedItems": {
+      "edges": [
+        {
+          "node": {
+            "name": "zfs",
+            "description": "OpenZFS on OS X",
+            "url": "https://github.com/openzfsonosx/zfs"
+          }
+        }
+      ]
+    }
+  },
+  {
     "login": "shenril",
     "name": "Shenril",
     "url": "https://github.com/shenril",
@@ -8707,6 +8696,25 @@
     "bio": "",
     "pinnedItems": {
       "edges": []
+    }
+  },
+  {
+    "login": "wattai",
+    "name": "wattai",
+    "url": "https://github.com/wattai",
+    "location": "Tokyo / Japan",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/10399305?u=d9f147dfbd3eb363047978ab11be67218895a44d&v=4",
+    "bio": "I am a machine learning related engineer in japan 🇯🇵",
+    "pinnedItems": {
+      "edges": [
+        {
+          "node": {
+            "name": "affordable-inverted-pendulum",
+            "description": "Design an inverted pendulum in affordable price.",
+            "url": "https://github.com/wattai/affordable-inverted-pendulum"
+          }
+        }
+      ]
     }
   },
   {
@@ -9552,6 +9560,17 @@
     }
   },
   {
+    "login": "azihsoyn",
+    "name": "Naoya Yoshizawa",
+    "url": "https://github.com/azihsoyn",
+    "location": "Yokohama, Japan",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/1225998?u=ad3ab713e0050cb751fcf9f42736b915f9992e2b&v=4",
+    "bio": "https://rehash.fm",
+    "pinnedItems": {
+      "edges": []
+    }
+  },
+  {
     "login": "fummicc1",
     "name": "Fumiya Tanaka",
     "url": "https://github.com/fummicc1",
@@ -9628,17 +9647,6 @@
     }
   },
   {
-    "login": "azihsoyn",
-    "name": "Naoya Yoshizawa",
-    "url": "https://github.com/azihsoyn",
-    "location": "Yokohama, Japan",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/1225998?u=ad3ab713e0050cb751fcf9f42736b915f9992e2b&v=4",
-    "bio": "https://rehash.fm",
-    "pinnedItems": {
-      "edges": []
-    }
-  },
-  {
     "login": "espresso3389",
     "name": "Takashi Kawasaki",
     "url": "https://github.com/espresso3389",
@@ -9669,25 +9677,6 @@
     }
   },
   {
-    "login": "piroz",
-    "name": "Hiroshi Murakami",
-    "url": "https://github.com/piroz",
-    "location": "Osaka, Japan",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/8933647?u=d19b9928461a63aeb5d175e249a5bee188176a56&v=4",
-    "bio": "I am a software engineer in Osaka, Japan. I love visiting old temples and shrines.\r\nI love ramen.",
-    "pinnedItems": {
-      "edges": [
-        {
-          "node": {
-            "name": "piroz",
-            "description": "Config files for my GitHub profile.",
-            "url": "https://github.com/piroz/piroz"
-          }
-        }
-      ]
-    }
-  },
-  {
     "login": "Fs02",
     "name": "Surya Asriadie",
     "url": "https://github.com/Fs02",
@@ -9704,6 +9693,17 @@
           }
         }
       ]
+    }
+  },
+  {
+    "login": "nabettu",
+    "name": "tatsuaki watanabe",
+    "url": "https://github.com/nabettu",
+    "location": "Japan",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/5053646?u=486d7c47b4f5e81a83091a8c83d7b83d0fc12f50&v=4",
+    "bio": "趣味は技術の無駄使いです",
+    "pinnedItems": {
+      "edges": []
     }
   },
   {
@@ -9813,6 +9813,25 @@
     }
   },
   {
+    "login": "piroz",
+    "name": "Hiroshi Murakami",
+    "url": "https://github.com/piroz",
+    "location": "Osaka, Japan",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/8933647?u=d19b9928461a63aeb5d175e249a5bee188176a56&v=4",
+    "bio": "I am a software engineer in Osaka, Japan. I love visiting old temples and shrines.\r\nI love ramen.",
+    "pinnedItems": {
+      "edges": [
+        {
+          "node": {
+            "name": "piroz",
+            "description": "Config files for my GitHub profile.",
+            "url": "https://github.com/piroz/piroz"
+          }
+        }
+      ]
+    }
+  },
+  {
     "login": "treastrain",
     "name": "treastrain / Tanaka Ryoga",
     "url": "https://github.com/treastrain",
@@ -9851,17 +9870,6 @@
     }
   },
   {
-    "login": "nabettu",
-    "name": "tatsuaki watanabe",
-    "url": "https://github.com/nabettu",
-    "location": "Japan",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/5053646?u=486d7c47b4f5e81a83091a8c83d7b83d0fc12f50&v=4",
-    "bio": "趣味は技術の無駄使いです",
-    "pinnedItems": {
-      "edges": []
-    }
-  },
-  {
     "login": "nnsnodnb",
     "name": "Yuya Oka",
     "url": "https://github.com/nnsnodnb",
@@ -9875,6 +9883,25 @@
             "name": "kalyke",
             "description": ":toolbox: A library for interacting with APNs and VoIP using HTTP/2.",
             "url": "https://github.com/nnsnodnb/kalyke"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "login": "shinyoshiaki",
+    "name": "Shin Yoshiaki",
+    "url": "https://github.com/shinyoshiaki",
+    "location": "Japan/Tokyo",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/16427740?u=1d94090af04be3dd215e012683daadbd9049c5ef&v=4",
+    "bio": "Born in 1997.\r\nStarted working in 2020",
+    "pinnedItems": {
+      "edges": [
+        {
+          "node": {
+            "name": "werift-webrtc",
+            "description": "WebRTC Implementation for TypeScript (Node.js), includes ICE/DTLS/SCTP/RTP/SRTP/WEBM/MP4",
+            "url": "https://github.com/shinyoshiaki/werift-webrtc"
           }
         }
       ]
@@ -9960,25 +9987,6 @@
     }
   },
   {
-    "login": "shinyoshiaki",
-    "name": "Shin Yoshiaki",
-    "url": "https://github.com/shinyoshiaki",
-    "location": "Japan/Tokyo",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/16427740?u=1d94090af04be3dd215e012683daadbd9049c5ef&v=4",
-    "bio": "Born in 1997.\r\nStarted working in 2020",
-    "pinnedItems": {
-      "edges": [
-        {
-          "node": {
-            "name": "werift-webrtc",
-            "description": "WebRTC Implementation for TypeScript (Node.js), includes ICE/DTLS/SCTP/RTP/SRTP/WEBM/MP4",
-            "url": "https://github.com/shinyoshiaki/werift-webrtc"
-          }
-        }
-      ]
-    }
-  },
-  {
     "login": "hirotomoyamada",
     "name": "Hirotomo Yamada",
     "url": "https://github.com/hirotomoyamada",
@@ -10011,25 +10019,6 @@
             "name": "europa",
             "description": null,
             "url": "https://github.com/peacock0803sz/europa"
-          }
-        }
-      ]
-    }
-  },
-  {
-    "login": "ucpr",
-    "name": "taichi uchihara",
-    "url": "https://github.com/ucpr",
-    "location": "Tokyo, Japan",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/17886370?u=c545fcd30a9dafab3ee04e48655430482ac7d6a2&v=4",
-    "bio": "Software Engineer focused on Backend, SRE, and Observability.\r\n",
-    "pinnedItems": {
-      "edges": [
-        {
-          "node": {
-            "name": "dotfiles",
-            "description": ":rocket::rocket::rocket::rocket::rocket::rocket:",
-            "url": "https://github.com/ucpr/dotfiles"
           }
         }
       ]
@@ -10166,6 +10155,25 @@
             "name": "camera.calmery.moe",
             "description": null,
             "url": "https://github.com/calmery/camera.calmery.moe"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "login": "ucpr",
+    "name": "taichi uchihara",
+    "url": "https://github.com/ucpr",
+    "location": "Tokyo, Japan",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/17886370?u=c545fcd30a9dafab3ee04e48655430482ac7d6a2&v=4",
+    "bio": "Software Engineer focused on Backend, SRE, and Observability.\r\n",
+    "pinnedItems": {
+      "edges": [
+        {
+          "node": {
+            "name": "dotfiles",
+            "description": ":rocket::rocket::rocket::rocket::rocket::rocket:",
+            "url": "https://github.com/ucpr/dotfiles"
           }
         }
       ]
@@ -10433,6 +10441,25 @@
     }
   },
   {
+    "login": "nanaism",
+    "name": "大賀 愛一郎（oga_aiichiro）",
+    "url": "https://github.com/nanaism",
+    "location": "Fukuoka, Japan",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/72681409?u=fc04e6d57edf80b3c2a2a2970a05ec209bdf7ea2&v=4",
+    "bio": "Hiya!",
+    "pinnedItems": {
+      "edges": [
+        {
+          "node": {
+            "name": "yomiyasu",
+            "description": "AI生成の日本語を自然な日本語へ推敲するAgent Skill / Agent Skill for Refining AI-Generated Japanese into Natural Japanese",
+            "url": "https://github.com/nanaism/yomiyasu"
+          }
+        }
+      ]
+    }
+  },
+  {
     "login": "Laica-Lunasys",
     "name": "Laica Lunasys",
     "url": "https://github.com/Laica-Lunasys",
@@ -10484,25 +10511,6 @@
             "name": "fluency",
             "description": "High throughput data ingestion logger to Fluentd, AWS S3 and Treasure Data",
             "url": "https://github.com/komamitsu/fluency"
-          }
-        }
-      ]
-    }
-  },
-  {
-    "login": "nanaism",
-    "name": "大賀 愛一郎（oga_aiichiro）",
-    "url": "https://github.com/nanaism",
-    "location": "Fukuoka, Japan",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/72681409?u=fc04e6d57edf80b3c2a2a2970a05ec209bdf7ea2&v=4",
-    "bio": "Hiya!",
-    "pinnedItems": {
-      "edges": [
-        {
-          "node": {
-            "name": "yomiyasu",
-            "description": "AI生成の日本語を自然な日本語へ推敲するAgent Skill / Agent Skill for Refining AI-Generated Japanese into Natural Japanese",
-            "url": "https://github.com/nanaism/yomiyasu"
           }
         }
       ]
@@ -10596,17 +10604,6 @@
     }
   },
   {
-    "login": "JamBalaya56562",
-    "name": "Jam Balaya",
-    "url": "https://github.com/JamBalaya56562",
-    "location": "Japan",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/88115388?u=665c0ef4652dbb06ba0cfd64e7aec5fb343c85ce&v=4",
-    "bio": "Shogi and Mahjong Player♟️🀄",
-    "pinnedItems": {
-      "edges": []
-    }
-  },
-  {
     "login": "felixvd",
     "name": "Felix von Drigalski",
     "url": "https://github.com/felixvd",
@@ -10620,25 +10617,6 @@
             "name": "o2ac-ur",
             "description": "The solution used by Team O2AC at the World Robot Summit 2020 Assembly Challenge",
             "url": "https://github.com/o2ac/o2ac-ur"
-          }
-        }
-      ]
-    }
-  },
-  {
-    "login": "yuminn-k",
-    "name": "Yumin Kim",
-    "url": "https://github.com/yuminn-k",
-    "location": "Tokyo, Japan",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/55650732?u=df9ad68399ed83c23e6a0b3dc48754ace2fd5b83&v=4",
-    "bio": "SRE at @nextbeat-dev ",
-    "pinnedItems": {
-      "edges": [
-        {
-          "node": {
-            "name": "opentelemetry-collector",
-            "description": "OpenTelemetry Collector",
-            "url": "https://github.com/open-telemetry/opentelemetry-collector"
           }
         }
       ]
@@ -10664,6 +10642,25 @@
     }
   },
   {
+    "login": "yuminn-k",
+    "name": "Yumin Kim",
+    "url": "https://github.com/yuminn-k",
+    "location": "Tokyo, Japan",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/55650732?u=df9ad68399ed83c23e6a0b3dc48754ace2fd5b83&v=4",
+    "bio": "SRE at @nextbeat-dev ",
+    "pinnedItems": {
+      "edges": [
+        {
+          "node": {
+            "name": "opentelemetry-collector",
+            "description": "OpenTelemetry Collector",
+            "url": "https://github.com/open-telemetry/opentelemetry-collector"
+          }
+        }
+      ]
+    }
+  },
+  {
     "login": "yomiplush",
     "name": "YomiPlush",
     "url": "https://github.com/yomiplush",
@@ -10680,6 +10677,17 @@
           }
         }
       ]
+    }
+  },
+  {
+    "login": "JamBalaya56562",
+    "name": "Jam Balaya",
+    "url": "https://github.com/JamBalaya56562",
+    "location": "Japan",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/88115388?u=665c0ef4652dbb06ba0cfd64e7aec5fb343c85ce&v=4",
+    "bio": "Shogi and Mahjong Player♟️🀄",
+    "pinnedItems": {
+      "edges": []
     }
   },
   {
@@ -10838,25 +10846,6 @@
     }
   },
   {
-    "login": "hiroaki-com",
-    "name": "hiroaki-com",
-    "url": "https://github.com/hiroaki-com",
-    "location": "Sapporo Hokkaido Japan",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/92197575?u=cf0845c541cd078eaef383752423fd73da42b480&v=4",
-    "bio": "Independent Software Developer",
-    "pinnedItems": {
-      "edges": [
-        {
-          "node": {
-            "name": "hkdocs",
-            "description": "A personal knowledge base that consolidates a tech blog, work notes, and a diary. ",
-            "url": "https://github.com/hiroaki-com/hkdocs"
-          }
-        }
-      ]
-    }
-  },
-  {
     "login": "jotaro-yano",
     "name": "Jotaro Yano",
     "url": "https://github.com/jotaro-yano",
@@ -10985,6 +10974,25 @@
     }
   },
   {
+    "login": "hiroaki-com",
+    "name": "hiroaki-com",
+    "url": "https://github.com/hiroaki-com",
+    "location": "Sapporo Hokkaido Japan",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/92197575?u=cf0845c541cd078eaef383752423fd73da42b480&v=4",
+    "bio": "Independent Software Developer",
+    "pinnedItems": {
+      "edges": [
+        {
+          "node": {
+            "name": "hkdocs",
+            "description": "A personal knowledge base that consolidates a tech blog, work notes, and a diary. ",
+            "url": "https://github.com/hiroaki-com/hkdocs"
+          }
+        }
+      ]
+    }
+  },
+  {
     "login": "kphrx",
     "name": "kPherox",
     "url": "https://github.com/kphrx",
@@ -11017,6 +11025,25 @@
             "name": "WinUI3Localizer",
             "description": "The WinUI3Localizer is a NuGet package that helps you localize your WinUI 3 app.",
             "url": "https://github.com/AndrewKeepCoding/WinUI3Localizer"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "login": "kajisho5",
+    "name": "Shogo Kajiyama",
+    "url": "https://github.com/kajisho5",
+    "location": "Japan",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/20648875?u=84f861929de1c0a2393c783cda80041ca725f657&v=4",
+    "bio": "Video / Audio / Streaming Engineer\r\nBuilding tools for real-world event production.\r\nAI × FFmpeg × Automation",
+    "pinnedItems": {
+      "edges": [
+        {
+          "node": {
+            "name": "ffmpeg-skill",
+            "description": "Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys.",
+            "url": "https://github.com/kajisho5/ffmpeg-skill"
           }
         }
       ]
@@ -11102,6 +11129,25 @@
     }
   },
   {
+    "login": "PeyaPeyaPeyang",
+    "name": "Peyang",
+    "url": "https://github.com/PeyaPeyaPeyang",
+    "location": "Yokohama, Japan",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/42040068?u=6743c6c997aa6077d0b062813983d8137616d382&v=4",
+    "bio": "",
+    "pinnedItems": {
+      "edges": [
+        {
+          "node": {
+            "name": "TeamKUNPluginManager",
+            "description": "Automatically downloads plugins and their dependencies from repositories and provides advanced server management support.",
+            "url": "https://github.com/TeamKun/TeamKUNPluginManager"
+          }
+        }
+      ]
+    }
+  },
+  {
     "login": "katabame",
     "name": "本田珠彩",
     "url": "https://github.com/katabame",
@@ -11164,25 +11210,6 @@
             "name": "vue-handson",
             "description": "vueの練習、簡単なアプリ作成",
             "url": "https://github.com/ymd65536/vue-handson"
-          }
-        }
-      ]
-    }
-  },
-  {
-    "login": "PeyaPeyaPeyang",
-    "name": "Peyang",
-    "url": "https://github.com/PeyaPeyaPeyang",
-    "location": "Yokohama, Japan",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/42040068?u=6743c6c997aa6077d0b062813983d8137616d382&v=4",
-    "bio": "",
-    "pinnedItems": {
-      "edges": [
-        {
-          "node": {
-            "name": "TeamKUNPluginManager",
-            "description": "Automatically downloads plugins and their dependencies from repositories and provides advanced server management support.",
-            "url": "https://github.com/TeamKun/TeamKUNPluginManager"
           }
         }
       ]
@@ -11632,19 +11659,19 @@
     }
   },
   {
-    "login": "kajisho5",
-    "name": "Shogo Kajiyama",
-    "url": "https://github.com/kajisho5",
+    "login": "tuna2134",
+    "name": "Masato Kikuchi",
+    "url": "https://github.com/tuna2134",
     "location": "Japan",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/20648875?u=84f861929de1c0a2393c783cda80041ca725f657&v=4",
-    "bio": "Video / Audio / Streaming Engineer\r\nBuilding tools for real-world event production.\r\nAI × FFmpeg × Automation",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/45692264?u=847039423c1c414ed098ff694530b7a556c5f1e6&v=4",
+    "bio": "@TEIGI_3の描いた絵をアイコンに利用しています。",
     "pinnedItems": {
       "edges": [
         {
           "node": {
-            "name": "ffmpeg-skill",
-            "description": "Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys.",
-            "url": "https://github.com/kajisho5/ffmpeg-skill"
+            "name": "python",
+            "description": "Unoffical API wrapper that you can use voicevox easy!",
+            "url": "https://github.com/voicevox-client/python"
           }
         }
       ]
@@ -11683,6 +11710,25 @@
             "name": "TweetVim",
             "description": "twitter client for vim",
             "url": "https://github.com/basyura/TweetVim"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "login": "furukawa1020",
+    "name": "furukawa　kotaro",
+    "url": "https://github.com/furukawa1020",
+    "location": "JAPAN",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/184196986?u=8d678a355852f5d07c06b59d52057406383bc7d0&v=4",
+    "bio": "Kanazawa Univ. School of Entrepreneurial and Innovation Studies. B2 →  / Pseudo-engineer / ex-RCJ / Pursuing user-friendly things, systems & community design 🐡",
+    "pinnedItems": {
+      "edges": [
+        {
+          "node": {
+            "name": "furukawalabo1",
+            "description": "💬 お前って結局何が作れるん？技術スタックは？(意訳）」と突っ込まれることが増えてきたのでここでひとつ、アーキテクチャ的に必然性があり美しい構成のフルスタックウェブポートフォリオサイトを作ろう！というノリで作りました",
+            "url": "https://github.com/furukawa1020/furukawalabo1"
           }
         }
       ]
@@ -11776,25 +11822,6 @@
     }
   },
   {
-    "login": "tuna2134",
-    "name": "Masato Kikuchi",
-    "url": "https://github.com/tuna2134",
-    "location": "Japan",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/45692264?u=847039423c1c414ed098ff694530b7a556c5f1e6&v=4",
-    "bio": "@TEIGI_3の描いた絵をアイコンに利用しています。",
-    "pinnedItems": {
-      "edges": [
-        {
-          "node": {
-            "name": "python",
-            "description": "Unoffical API wrapper that you can use voicevox easy!",
-            "url": "https://github.com/voicevox-client/python"
-          }
-        }
-      ]
-    }
-  },
-  {
     "login": "NEKOYASAN",
     "name": "Taiyu Yoshizawa",
     "url": "https://github.com/NEKOYASAN",
@@ -11808,25 +11835,6 @@
             "name": "pnpm-license-exporter",
             "description": null,
             "url": "https://github.com/luco-inc/pnpm-license-exporter"
-          }
-        }
-      ]
-    }
-  },
-  {
-    "login": "furukawa1020",
-    "name": "furukawa　kotaro",
-    "url": "https://github.com/furukawa1020",
-    "location": "JAPAN",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/184196986?u=8d678a355852f5d07c06b59d52057406383bc7d0&v=4",
-    "bio": "Kanazawa Univ. School of Entrepreneurial and Innovation Studies. B2 →  / Pseudo-engineer / ex-RCJ / Pursuing user-friendly things, systems & community design 🐡",
-    "pinnedItems": {
-      "edges": [
-        {
-          "node": {
-            "name": "furukawalabo1",
-            "description": "💬 お前って結局何が作れるん？技術スタックは？(意訳）」と突っ込まれることが増えてきたのでここでひとつ、アーキテクチャ的に必然性があり美しい構成のフルスタックウェブポートフォリオサイトを作ろう！というノリで作りました",
-            "url": "https://github.com/furukawa1020/furukawalabo1"
           }
         }
       ]
@@ -11952,25 +11960,6 @@
             "name": "goda-preview.vim",
             "description": "Preview Markdown, AsciiDoc, reStructuredText and Textile in the browser as you type, on goda.vim: a replacement for previm.",
             "url": "https://github.com/raa0121/goda-preview.vim"
-          }
-        }
-      ]
-    }
-  },
-  {
-    "login": "idMJA",
-    "name": "Kiyomi F. (aka. iaMJ)",
-    "url": "https://github.com/idMJA",
-    "location": "Okinawa, Japan | Aceh, Indonesia",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/108927987?u=87418cb2b38ba1fb6b9a6251e198c954f582c1db&v=4",
-    "bio": "Not a Dev.\r\n\r\nAcehnese, Indonesian, English, Malaysian, Japanese?",
-    "pinnedItems": {
-      "edges": [
-        {
-          "node": {
-            "name": "Soundy",
-            "description": "A powerful music bot built with Seyfert and lavalink-client to play high quality music in your Discord server for free.",
-            "url": "https://github.com/idMJA/Soundy"
           }
         }
       ]
@@ -12113,6 +12102,25 @@
     }
   },
   {
+    "login": "idMJA",
+    "name": "Kiyomi F. (aka. iaMJ)",
+    "url": "https://github.com/idMJA",
+    "location": "Okinawa, Japan | Aceh, Indonesia",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/108927987?u=87418cb2b38ba1fb6b9a6251e198c954f582c1db&v=4",
+    "bio": "Not a Dev.\r\n\r\nAcehnese, Indonesian, English, Malaysian, Japanese?",
+    "pinnedItems": {
+      "edges": [
+        {
+          "node": {
+            "name": "Soundy",
+            "description": "A powerful music bot built with Seyfert and lavalink-client to play high quality music in your Discord server for free.",
+            "url": "https://github.com/idMJA/Soundy"
+          }
+        }
+      ]
+    }
+  },
+  {
     "login": "onozaty",
     "name": "onozaty",
     "url": "https://github.com/onozaty",
@@ -12211,25 +12219,6 @@
     }
   },
   {
-    "login": "akabe",
-    "name": "Akinori ABE",
-    "url": "https://github.com/akabe",
-    "location": "Japan",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/6229475?u=04d98c06ba64569d872b04a06772ac2761131a56&v=4",
-    "bio": "",
-    "pinnedItems": {
-      "edges": [
-        {
-          "node": {
-            "name": "ocaml-jupyter",
-            "description": "An OCaml kernel for Jupyter (IPython) notebook",
-            "url": "https://github.com/akabe/ocaml-jupyter"
-          }
-        }
-      ]
-    }
-  },
-  {
     "login": "135yshr",
     "name": "135yshr",
     "url": "https://github.com/135yshr",
@@ -12243,6 +12232,25 @@
             "name": "meow",
             "description": " Meow Programming Language — a cat-themed functional programming language that transpiles .nyan files to Go",
             "url": "https://github.com/135yshr/meow"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "login": "akabe",
+    "name": "Akinori ABE",
+    "url": "https://github.com/akabe",
+    "location": "Japan",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/6229475?u=04d98c06ba64569d872b04a06772ac2761131a56&v=4",
+    "bio": "",
+    "pinnedItems": {
+      "edges": [
+        {
+          "node": {
+            "name": "ocaml-jupyter",
+            "description": "An OCaml kernel for Jupyter (IPython) notebook",
+            "url": "https://github.com/akabe/ocaml-jupyter"
           }
         }
       ]
@@ -12469,25 +12477,6 @@
     }
   },
   {
-    "login": "h-east",
-    "name": "h_east",
-    "url": "https://github.com/h-east",
-    "location": "Osaka, Japan",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/518808?u=ef5077b104d96f26ad7cbbe61d0616b445dc2f77&v=4",
-    "bio": "ViAI maintainer.\r\nVim contributor. 500+ patches, and I translate the ViAI docs into Japanese.",
-    "pinnedItems": {
-      "edges": [
-        {
-          "node": {
-            "name": "viai",
-            "description": "ViAI - Vim Advanced Integrated",
-            "url": "https://github.com/h-east/viai"
-          }
-        }
-      ]
-    }
-  },
-  {
     "login": "eunos-1128",
     "name": "UENO, M.",
     "url": "https://github.com/eunos-1128",
@@ -12501,6 +12490,25 @@
             "name": "fish-kernel",
             "description": "A fish kernel for Jupyter",
             "url": "https://github.com/eunos-1128/fish-kernel"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "login": "h-east",
+    "name": "h_east",
+    "url": "https://github.com/h-east",
+    "location": "Osaka, Japan",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/518808?u=ef5077b104d96f26ad7cbbe61d0616b445dc2f77&v=4",
+    "bio": "ViAI maintainer.\r\nVim contributor. 500+ patches, and I translate the ViAI docs into Japanese.",
+    "pinnedItems": {
+      "edges": [
+        {
+          "node": {
+            "name": "viai",
+            "description": "ViAI - Vim Advanced Integrated",
+            "url": "https://github.com/h-east/viai"
           }
         }
       ]
@@ -12687,6 +12695,17 @@
     "location": "Tsukuba, Ibaraki, Japan",
     "avatarUrl": "https://avatars.githubusercontent.com/u/167261778?u=e35f5b999c194e0865298e01e57d89a167819c1c&v=4",
     "bio": "Office staff & surveying technician | CAD, VBA, QGIS | Developing an educational app for my side job at a tutoring school. “I set the fire—everyone, put it out.",
+    "pinnedItems": {
+      "edges": []
+    }
+  },
+  {
+    "login": "sinsoku",
+    "name": "Takumi Shotoku",
+    "url": "https://github.com/sinsoku",
+    "location": "Japan",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/248174?u=679698ae9aa6ac1cd046737efadd767c154326c6&v=4",
+    "bio": "",
     "pinnedItems": {
       "edges": []
     }
@@ -13010,25 +13029,6 @@
     }
   },
   {
-    "login": "baijunjie",
-    "name": "BaiJunjie",
-    "url": "https://github.com/baijunjie",
-    "location": "Tokyo, Japan",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/7956480?u=9de11c59c984655d76a5b4980a5579e79601e9b9&v=4",
-    "bio": "o(TωT)o ",
-    "pinnedItems": {
-      "edges": [
-        {
-          "node": {
-            "name": "react-native-input-scroll-view",
-            "description": "Perfect TextInput ScrollView",
-            "url": "https://github.com/baijunjie/react-native-input-scroll-view"
-          }
-        }
-      ]
-    }
-  },
-  {
     "login": "DennisSmolek",
     "name": "Dennis Smolek",
     "url": "https://github.com/DennisSmolek",
@@ -13042,6 +13042,25 @@
             "name": "react-three-jolt",
             "description": "⚡ Jolt physics in React",
             "url": "https://github.com/pmndrs/react-three-jolt"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "login": "baijunjie",
+    "name": "BaiJunjie",
+    "url": "https://github.com/baijunjie",
+    "location": "Tokyo, Japan",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/7956480?u=9de11c59c984655d76a5b4980a5579e79601e9b9&v=4",
+    "bio": "o(TωT)o ",
+    "pinnedItems": {
+      "edges": [
+        {
+          "node": {
+            "name": "react-native-input-scroll-view",
+            "description": "Perfect TextInput ScrollView",
+            "url": "https://github.com/baijunjie/react-native-input-scroll-view"
           }
         }
       ]
@@ -13477,6 +13496,25 @@
     }
   },
   {
+    "login": "shishi",
+    "name": "Shigenobu Nishikawa",
+    "url": "https://github.com/shishi",
+    "location": "Japan or Canada",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/341746?v=4",
+    "bio": "Programmer\r\nRuby, Rails, Rust, TypeScript",
+    "pinnedItems": {
+      "edges": [
+        {
+          "node": {
+            "name": "rash_alt",
+            "description": "This is a alt version solve problems which conflict name space with Hashie and out of dependency. Simple extension to Hashie::Mash for rubyified keys. ",
+            "url": "https://github.com/shishi/rash_alt"
+          }
+        }
+      ]
+    }
+  },
+  {
     "login": "blue0513",
     "name": "Taiju Aoki",
     "url": "https://github.com/blue0513",
@@ -13615,25 +13653,6 @@
             "name": "NTH",
             "description": "Dimensional Visual Instrument",
             "url": "https://github.com/urabexon/NTH"
-          }
-        }
-      ]
-    }
-  },
-  {
-    "login": "shishi",
-    "name": "Shigenobu Nishikawa",
-    "url": "https://github.com/shishi",
-    "location": "Japan or Canada",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/341746?v=4",
-    "bio": "Programmer\r\nRuby, Rails, Rust, TypeScript",
-    "pinnedItems": {
-      "edges": [
-        {
-          "node": {
-            "name": "rash_alt",
-            "description": "This is a alt version solve problems which conflict name space with Hashie and out of dependency. Simple extension to Hashie::Mash for rubyified keys. ",
-            "url": "https://github.com/shishi/rash_alt"
           }
         }
       ]
@@ -13784,6 +13803,17 @@
     }
   },
   {
+    "login": "amanetoki7",
+    "name": "雨音とき",
+    "url": "https://github.com/amanetoki7",
+    "location": "Aomori City, Aomori, Japan",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/201019579?u=1fe7572d7fd70b503ca467608df5451295b40d5c&v=4",
+    "bio": "",
+    "pinnedItems": {
+      "edges": []
+    }
+  },
+  {
     "login": "benrbray",
     "name": "Benjamin Bray",
     "url": "https://github.com/benrbray",
@@ -13860,25 +13890,6 @@
     }
   },
   {
-    "login": "officel",
-    "name": "NISHIMURA Yoshitaka",
-    "url": "https://github.com/officel",
-    "location": "Tokyo,Japan",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/110354?u=0de0c7ec19e37d42c9c3c420fdd6242a1b10db29&v=4",
-    "bio": "Maybe...Eengineer. Infra,Server,Front,etc... Surely full stack.",
-    "pinnedItems": {
-      "edges": [
-        {
-          "node": {
-            "name": "dotfiles",
-            "description": "My dotfiles.",
-            "url": "https://github.com/officel/dotfiles"
-          }
-        }
-      ]
-    }
-  },
-  {
     "login": "MaineK00n",
     "name": "MaineK00n",
     "url": "https://github.com/MaineK00n",
@@ -13936,17 +13947,6 @@
     }
   },
   {
-    "login": "amanetoki7",
-    "name": "雨音とき",
-    "url": "https://github.com/amanetoki7",
-    "location": "Aomori City, Aomori, Japan",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/201019579?u=1fe7572d7fd70b503ca467608df5451295b40d5c&v=4",
-    "bio": "",
-    "pinnedItems": {
-      "edges": []
-    }
-  },
-  {
     "login": "ushios",
     "name": "Shugo USHIO",
     "url": "https://github.com/ushios",
@@ -13998,6 +13998,25 @@
             "name": "obsidian-agent-client",
             "description": "Bring AI agents into Obsidian via Agent Client Protocol (ACP), such as Claude Code, Codex and Gemini CLI.",
             "url": "https://github.com/RAIT-09/obsidian-agent-client"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "login": "officel",
+    "name": "NISHIMURA Yoshitaka",
+    "url": "https://github.com/officel",
+    "location": "Tokyo,Japan",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/110354?u=0de0c7ec19e37d42c9c3c420fdd6242a1b10db29&v=4",
+    "bio": "Maybe...Eengineer. Infra,Server,Front,etc... Surely full stack.",
+    "pinnedItems": {
+      "edges": [
+        {
+          "node": {
+            "name": "dotfiles",
+            "description": "My dotfiles.",
+            "url": "https://github.com/officel/dotfiles"
           }
         }
       ]
@@ -14849,6 +14868,25 @@
     }
   },
   {
+    "login": "clins1994",
+    "name": "Caio",
+    "url": "https://github.com/clins1994",
+    "location": "Tokyo, Japan",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/1874643?u=62d65d4c69c699a566f93786b9fb02ec9f87f9ad&v=4",
+    "bio": "make it worthwhile 🪴",
+    "pinnedItems": {
+      "edges": [
+        {
+          "node": {
+            "name": "extensions",
+            "description": "Everything you need to extend Raycast.",
+            "url": "https://github.com/raycast/extensions"
+          }
+        }
+      ]
+    }
+  },
+  {
     "login": "takeyamayuki",
     "name": "Yuki Takeyama",
     "url": "https://github.com/takeyamayuki",
@@ -14947,25 +14985,6 @@
     }
   },
   {
-    "login": "jay-es",
-    "name": "Jun Shindo",
-    "url": "https://github.com/jay-es",
-    "location": "Tokyo, Japan",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/46585162?u=72aacbdb7a8fbf5470e66d79e5afa9147d155b24&v=4",
-    "bio": "@vuejs-jp and @vuejs-translations member. Maintaining the Japanese docs for Vue.js and Vite.",
-    "pinnedItems": {
-      "edges": [
-        {
-          "node": {
-            "name": "bootstrap-utilities-cheatsheet",
-            "description": "Bootstrap Utilities Cheat Sheet",
-            "url": "https://github.com/jay-es/bootstrap-utilities-cheatsheet"
-          }
-        }
-      ]
-    }
-  },
-  {
     "login": "alphasp",
     "name": null,
     "url": "https://github.com/alphasp",
@@ -14990,25 +15009,6 @@
             "name": "Ourin",
             "description": "Mac-native Ukagaka-compatible baseware for modern macOS.",
             "url": "https://github.com/eightman999/Ourin"
-          }
-        }
-      ]
-    }
-  },
-  {
-    "login": "clins1994",
-    "name": "Caio",
-    "url": "https://github.com/clins1994",
-    "location": "Tokyo, Japan",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/1874643?u=62d65d4c69c699a566f93786b9fb02ec9f87f9ad&v=4",
-    "bio": "make it worthwhile 🪴",
-    "pinnedItems": {
-      "edges": [
-        {
-          "node": {
-            "name": "extensions",
-            "description": "Everything you need to extend Raycast.",
-            "url": "https://github.com/raycast/extensions"
           }
         }
       ]
@@ -15066,6 +15066,25 @@
             "name": "astro-notion-blog",
             "description": "🚀 Begin building your very own Notion Blog with Astro.",
             "url": "https://github.com/otoyo/astro-notion-blog"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "login": "mayukojpn",
+    "name": "Mayo Moriyama",
+    "url": "https://github.com/mayukojpn",
+    "location": "Japan",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/1886443?u=b7ce55bb451b2ced202c80c803cb52af0b2369c2&v=4",
+    "bio": "",
+    "pinnedItems": {
+      "edges": [
+        {
+          "node": {
+            "name": "force-update-translations",
+            "description": "Apply WordPress.org theme and plugin translations to a site even if translations are not yet approved or language packs have not been released.",
+            "url": "https://github.com/mayukojpn/force-update-translations"
           }
         }
       ]
@@ -15186,6 +15205,25 @@
     }
   },
   {
+    "login": "jay-es",
+    "name": "Jun Shindo",
+    "url": "https://github.com/jay-es",
+    "location": "Tokyo, Japan",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/46585162?u=72aacbdb7a8fbf5470e66d79e5afa9147d155b24&v=4",
+    "bio": "@vuejs-jp and @vuejs-translations member. Maintaining the Japanese docs for Vue.js and Vite.",
+    "pinnedItems": {
+      "edges": [
+        {
+          "node": {
+            "name": "bootstrap-utilities-cheatsheet",
+            "description": "Bootstrap Utilities Cheat Sheet",
+            "url": "https://github.com/jay-es/bootstrap-utilities-cheatsheet"
+          }
+        }
+      ]
+    }
+  },
+  {
     "login": "aaharu",
     "name": "Haruaki OTAKE",
     "url": "https://github.com/aaharu",
@@ -15237,25 +15275,6 @@
             "name": "multi-agent-shogun",
             "description": "Samurai-inspired multi-agent system for Claude Code. Orchestrate parallel AI tasks via tmux with shogun → karo → ashigaru hierarchy.",
             "url": "https://github.com/yohey-w/multi-agent-shogun"
-          }
-        }
-      ]
-    }
-  },
-  {
-    "login": "mayukojpn",
-    "name": "Mayo Moriyama",
-    "url": "https://github.com/mayukojpn",
-    "location": "Japan",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/1886443?u=b7ce55bb451b2ced202c80c803cb52af0b2369c2&v=4",
-    "bio": "",
-    "pinnedItems": {
-      "edges": [
-        {
-          "node": {
-            "name": "force-update-translations",
-            "description": "Apply WordPress.org theme and plugin translations to a site even if translations are not yet approved or language packs have not been released.",
-            "url": "https://github.com/mayukojpn/force-update-translations"
           }
         }
       ]
@@ -15909,17 +15928,6 @@
     }
   },
   {
-    "login": "kurages",
-    "name": "kurages",
-    "url": "https://github.com/kurages",
-    "location": "Japan/Tokyo",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/73342826?u=48489ac24b5fa69f6eb08c806164c02241c24dba&v=4",
-    "bio": "社畜SE(仮)\r\n今日も炎上中",
-    "pinnedItems": {
-      "edges": []
-    }
-  },
-  {
     "login": "murajun1978",
     "name": "murajun1978",
     "url": "https://github.com/murajun1978",
@@ -15942,6 +15950,17 @@
     }
   },
   {
+    "login": "clover0916",
+    "name": "Clover_Midori",
+    "url": "https://github.com/clover0916",
+    "location": "Japan",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/64039436?u=10cd4a757f0221bbebc293af190abba1a3633ce3&v=4",
+    "bio": "",
+    "pinnedItems": {
+      "edges": []
+    }
+  },
+  {
     "login": "nanasess",
     "name": "Kentaro Ohkouchi",
     "url": "https://github.com/nanasess",
@@ -15958,17 +15977,6 @@
           }
         }
       ]
-    }
-  },
-  {
-    "login": "clover0916",
-    "name": "Clover_Midori",
-    "url": "https://github.com/clover0916",
-    "location": "Japan",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/64039436?u=10cd4a757f0221bbebc293af190abba1a3633ce3&v=4",
-    "bio": "",
-    "pinnedItems": {
-      "edges": []
     }
   },
   {
@@ -16037,6 +16045,17 @@
           }
         }
       ]
+    }
+  },
+  {
+    "login": "kurages",
+    "name": "kurages",
+    "url": "https://github.com/kurages",
+    "location": "Japan/Tokyo",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/73342826?u=48489ac24b5fa69f6eb08c806164c02241c24dba&v=4",
+    "bio": "社畜SE(仮)\r\n今日も炎上中",
+    "pinnedItems": {
+      "edges": []
     }
   },
   {
@@ -16328,25 +16347,6 @@
     }
   },
   {
-    "login": "kantacky",
-    "name": "Kanta Oikawa",
-    "url": "https://github.com/kantacky",
-    "location": "Japan",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/51151242?u=ad3c49f1c5e667deed06d91beb8b2bb77db898c7&v=4",
-    "bio": "Software Engineer",
-    "pinnedItems": {
-      "edges": [
-        {
-          "node": {
-            "name": "gitignore-cli",
-            "description": ".gitignore Generation CLI Tool Made with Swift",
-            "url": "https://github.com/kantacky/gitignore-cli"
-          }
-        }
-      ]
-    }
-  },
-  {
     "login": "chaploud",
     "name": "chaploud - Shota Kudo",
     "url": "https://github.com/chaploud",
@@ -16360,6 +16360,25 @@
             "name": "ClojureWasm",
             "description": "A JVM-free Clojure runtime in Zig — call WebAssembly from Clojure to use libraries written in any language.",
             "url": "https://github.com/clojurewasm/ClojureWasm"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "login": "kantacky",
+    "name": "Kanta Oikawa",
+    "url": "https://github.com/kantacky",
+    "location": "Japan",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/51151242?u=ad3c49f1c5e667deed06d91beb8b2bb77db898c7&v=4",
+    "bio": "Software Engineer",
+    "pinnedItems": {
+      "edges": [
+        {
+          "node": {
+            "name": "gitignore-cli",
+            "description": ".gitignore Generation CLI Tool Made with Swift",
+            "url": "https://github.com/kantacky/gitignore-cli"
           }
         }
       ]
@@ -16415,25 +16434,6 @@
     }
   },
   {
-    "login": "skoji",
-    "name": "Satoshi Kojima",
-    "url": "https://github.com/skoji",
-    "location": "Tokyo, Japan",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/119629?v=4",
-    "bio": "Loves cats, beer and Mad Max : Fury Road. ",
-    "pinnedItems": {
-      "edges": [
-        {
-          "node": {
-            "name": "gepub",
-            "description": "a generic EPUB library for Ruby : supports EPUB 3 ",
-            "url": "https://github.com/skoji/gepub"
-          }
-        }
-      ]
-    }
-  },
-  {
     "login": "Milly",
     "name": "Milly",
     "url": "https://github.com/Milly",
@@ -16447,6 +16447,25 @@
             "name": "denops.vim",
             "description": "🐜  An ecosystem of Vim/Neovim which allows developers to write cross-platform plugins in Deno",
             "url": "https://github.com/vim-denops/denops.vim"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "login": "skoji",
+    "name": "Satoshi Kojima",
+    "url": "https://github.com/skoji",
+    "location": "Tokyo, Japan",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/119629?v=4",
+    "bio": "Loves cats, beer and Mad Max : Fury Road. ",
+    "pinnedItems": {
+      "edges": [
+        {
+          "node": {
+            "name": "gepub",
+            "description": "a generic EPUB library for Ruby : supports EPUB 3 ",
+            "url": "https://github.com/skoji/gepub"
           }
         }
       ]
@@ -17317,25 +17336,6 @@
             "name": "han-monorepo-template",
             "description": null,
             "url": "https://github.com/Insik-Han/han-monorepo-template"
-          }
-        }
-      ]
-    }
-  },
-  {
-    "login": "miiton",
-    "name": null,
-    "url": "https://github.com/miiton",
-    "location": "Nara, Japan",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/468745?u=ff03d5610f08f58dc8fdf728069d52507212280c&v=4",
-    "bio": "I'm generating a programming font for japanese, named 'Cica'.",
-    "pinnedItems": {
-      "edges": [
-        {
-          "node": {
-            "name": "Cica",
-            "description": "プログラミング用日本語等幅フォント Cica(シカ)",
-            "url": "https://github.com/miiton/Cica"
           }
         }
       ]
